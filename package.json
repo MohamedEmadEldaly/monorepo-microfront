@@ -3,7 +3,10 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "start": "nx serve",
+    "start-host": "npx nx serve almatar-host",
+    "start-flights": "npx nx serve flights",
+    "start-hotels": "npx nx serve hotels",
+    "start-payment": "npx nx serve payment",
     "build": "nx build",
     "test": "nx test"
   },
