@@ -1,0 +1,20 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "emitDecoratorMetadata": false,
+    "target": "es2022",
+    "module": "preserve",
+    "lib": ["es2020", "dom"],
+    "baseUrl": ".",
+    "paths": {
+      "@monorepo-microfront/shared": ["libs/shared/src/index.ts"],
+      "@monorepo-microfront/ui": ["libs/ui/src/index.ts"],
+      "@monorepo-microfront/utils": ["libs/utils/src/index.ts"],
+      "flights/Routes": ["apps/flights/src/app/remote-entry/entry.routes.ts"],
+      "hotels/Routes": ["apps/hotels/src/app/remote-entry/entry.routes.ts"],
+      "payment/Routes": ["apps/payment/src/app/remote-entry/entry.routes.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
